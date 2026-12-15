@@ -1,0 +1,6 @@
+{
+  "name": "Emerald Rush",
+  "description": "A high-speed 2D momentum platformer inspired by classic 16-bit hedgehog adventures, featuring 360-degree loops, three playable heroes, and three handcrafted zones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
